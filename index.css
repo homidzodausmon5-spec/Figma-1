@@ -34,13 +34,6 @@ img {
   width: 1140px;
   margin: 0 auto;
 }
-
-.nav-area {
-  position: sticky;
-  top: 0;
-  z-index: 5;
-}
-
 .nav-line {
   display: flex;
   align-items: center;
@@ -112,5 +105,53 @@ img {
 
 .green-link:hover {
   background: #11823a;
+}
+.part {
+  margin-top: 56px;
+}
+
+.part-name {
+  font-size: 30px;
+  margin-bottom: 24px;
+}
+
+.posts {
+  display: flex;
+  gap: 32px;
+}
+
+.post-big {
+  width: 554px;
+}
+
+.post-big-pic {
+  width: 554px;
+  height: 400px;
+}
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-small-pic {
+  width: 244px;
+  height: 150px;
+}
+
+.post-list h3 {
+  font-size: 16px;
+}
+
+.view-all {
+  display: inline-block;
+  margin-top: 32px;
 }
 
