@@ -73,4 +73,44 @@ img {
   width: 28px;
   height: 22px;
 }
+.welcome {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 40px;
+  padding: 40px;
+  background: #e3ebee;
+}
+
+.welcome-pic {
+  width: 500px;
+  height: 320px;
+  background: white;
+}
+
+.welcome-info {
+  flex-grow: 1;
+}
+
+.welcome-sub {
+  color: #17a64a;
+}
+
+.welcome h1 {
+  font-size: 38px;
+  margin: 8px 0 16px;
+}
+
+.green-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 18px;
+  background: #17a64a;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.green-link:hover {
+  background: #11823a;
+}
 
