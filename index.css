@@ -203,3 +203,103 @@ img {
   padding: 16px 18px 24px;
 }
 
+.subscribe {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  background: #e3ebee;
+}
+
+.subscribe-pic {
+  width: 500px;
+  height: 220px;
+}
+
+.subscribe-form {
+  flex-grow: 1;
+}
+
+.subscribe-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mail-input {
+  display: block;
+  width: 100%;
+  margin: 16px 0;
+  padding: 12px;
+  border: 1px solid #c5d0d5;
+}
+
+.yellow-btn {
+  padding: 10px 18px;
+  margin-right: 8px;
+  background: #ffc42e;
+  border: none;
+}
+
+.base {
+  margin-top: 56px;
+  padding: 40px 0;
+  background: #f7f9fa;
+}
+
+.base-line {
+  display: flex;
+  gap: 48px;
+}
+
+.base-col {
+  width: 348px;
+}
+
+.nets {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.net-ico {
+  width: 20px;
+  height: 20px;
+}
+
+.arts li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.art-pic {
+  width: 86px;
+  height: 62px;
+}
+
+.find {
+  display: flex;
+  margin: 12px 0;
+}
+
+.find input {
+  flex-grow: 1;
+  padding: 8px;
+  border: 1px solid #c5d0d5;
+}
+
+.find button {
+  padding: 0 16px;
+  background: #6e8b99;
+  color: white;
+  border: none;
+}
+
+.copy {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #8a9aa3;
+}
+
